@@ -36,7 +36,7 @@ oxipng = { version = "~10.2", default-features = false, features = ["parallel", 
 # Writes the intermediate PNG/APNG for converted files; oxipng then optimizes it.
 png = "0.18"
 rayon = "1"
-rfd = "0.17"
+rfd = "0.18"
 serde = { version = "1", features = ["derive"] }
 thiserror = "2"
 
